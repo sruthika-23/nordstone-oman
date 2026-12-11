@@ -1,0 +1,1 @@
+tailwind.config={theme:{extend:{fontFamily:{sans:['Plus Jakarta Sans','Noto Sans Arabic','system-ui','sans-serif']},colors:{bg:'var(--bg)',sf:'var(--sf)',tint:'var(--tint)',ink:'var(--ink)',mut:'var(--mut)',ln:'var(--ln)',brand:'#ea580c',bd:'#c2410c',deep:'#1f1209'},boxShadow:{soft:'var(--sh)'}}}}
