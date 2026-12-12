@@ -32,18 +32,121 @@
 .pc .tx{@apply p-5 flex flex-col gap-2 flex-1}.pc .tx h3{@apply m-0}.pc .tx p{@apply mb-1}.pc .tx .rm{@apply mt-auto self-start}
 .inp{@apply w-full px-4 py-3 rounded-xl border border-ln bg-sf text-ink placeholder:text-mut}
 .sec{@apply py-16}.alt{@apply bg-tint}
+/* Custom override to ensure images fit perfectly in the feature-image wrapper */
+.feature-image { @apply !w-[calc(100%+3rem)] !-mt-6 !-mx-6 !mb-4 !rounded-t-2xl overflow-hidden; }
+.feature-image img { @apply !w-full !h-auto !object-cover; }
 }
 </style>
 </head>
 <body class="font-sans antialiased leading-relaxed" data-page="industries">
 <main>
-<div class="pghead"><div class="w"><div class="crumb text-sm text-orange-200 mb-3"><a href="index.html" data-ar="الرئيسية"></a>  <span data-ar="الصناعات"></span></div><span class="eb !text-orange-300" data-ar="الصناعات">Industries</span><h1 data-ar="القطاعات التي نخدمها في عُمان">Industries We Serve in Oman</h1><p data-ar="معدات عمليات معتمدة لأكثر القطاعات تطلبًا.">Certified process equipment for the most demanding industries.</p></div></div><section class="sec"><div class="w grid md:grid-cols-2 gap-5">
-<div class="card"><div class="feature-image"><img src="assets/images/products/oil-gas-skids.webp" alt=""></div><h3 data-ar="النفط والغاز والبتروكيماويات">Oil, Gas & Petrochemical</h3><p data-ar="أوعية ضغط وأعمدة ومفاعلات ووحدات عمليات ومبادلات حرارة وخزانات وصمامات متخصصة.">Pressure vessels, columns, reactors, process skids, heat exchangers, storage tanks (crude, fuel, LPG, LNG, chemical) and specialized valves.</p></div>
-<div class="card"><div class="feature-image"><img src="assets/images/products/bioreactors.webp" alt=""></div><h3 data-ar="التصنيع الكيميائي والصيدلاني">Chemical & Pharmaceutical Manufacturing</h3><p data-ar="مفاعلات مخلوطة وحيوية ومفاعلات بلمرة وخزانات عمليات ووحدات تنظيف وخزانات تخزين بمواصفات صيدلانية.">Stirred tank reactors, bioreactors, polymerization reactors, process tanks, CIP/SIP skids and pharma-grade storage tanks.</p></div>
-<div class="card"><div class="feature-image"><img src="assets/images/products/steam-boilers.webp" alt=""></div><h3 data-ar="توليد الطاقة والطاقة المتجددة">Power Generation & Energy</h3><p data-ar="غلايات بخارية وحرارة مهدرة وسخانات مياه التغذية وأوعية نزع الهواء وأنظمة تخزين الطاقة الحرارية.">Steam and waste-heat boilers, economizers, feedwater heaters, deaerators, steam drums and thermal energy storage systems.</p></div>
-<div class="card"><div class="feature-image"><img src="assets/images/products/water-storage-tanks.webp" alt=""></div><h3 data-ar="معالجة المياه والمرافق">Water Treatment & Utilities</h3><p data-ar="خزانات مياه ومكافحة حرائق ووحدات معالجة للاستخدام البلدي والصناعي.">Water storage tanks, fire-fighting tanks and water treatment skids for municipal and industrial use.</p></div>
-<div class="card"><div class="feature-image"><img src="assets/images/products/blast-furnace-gas-valves.webp" alt=""></div><h3 data-ar="الصلب والمعادن">Steel & Metals</h3><p data-ar="صمامات غاز الأفران العالية ومواقد الهواء الساخن ومعدات تنظيف الغاز.">Blast furnace gas valves, hot blast stove valves and gas-cleaning equipment.</p></div>
-<div class="card"><div class="feature-image"><img src="assets/images/products/hvac-thermal-skids.webp" alt=""></div><h3 data-ar="التكييف والبنية التحتية">HVAC & Infrastructure</h3><p data-ar="خزانات التمدد والخزانات العازلة ووحدات الحرارة وأنظمة أنابيب التكييف الرئيسية.">Expansion tanks, buffer tanks, thermal skids and high-side HVAC pipeline systems.</p></div></div></section><section class="sec"><div class="w"><div class="rounded-3xl text-center text-white px-6 py-12 md:p-14 bg-gradient-to-r from-bd to-brand"><h2 class="text-3xl md:text-4xl font-extrabold" data-ar="هل أنت مستعد لبدء مشروعك؟">Ready to Start Your Project?</h2><p class="text-orange-50 mt-3" data-ar="احصل على عرض سعر مخصص من فريقنا الهندسي.">Get a custom quote from our engineering team — pressure vessels, heat exchangers, boilers & HVAC systems.</p>
+<div class="pghead"><div class="w"><div class="crumb text-sm text-orange-200 mb-3"><a href="index.html" data-ar="الرئيسية"></a>  <span data-ar="الصناعات"></span></div><span class="eb !text-orange-300" data-ar="الصناعات">Industries</span><h1 data-ar="القطاعات التي نخدمها في عُمان">Industries We Serve in Oman</h1><p data-ar="معدات عمليات معتمدة لأكثر القطاعات تطلبًا.">Certified process equipment for the most demanding industries.</p></div></div>
+
+<section class="sec">
+<div class="w grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+    
+    <!-- 1 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/oil-gas-skids.webp" alt="Oil, Gas & Petrochemical"></div>
+        <h3 data-ar="النفط والغاز والبتروكيماويات">Oil, Gas & Petrochemical</h3>
+        <p data-ar="أوعية ضغط وأعمدة ومفاعلات ووحدات عمليات ومبادلات حرارة وخزانات وصمامات متخصصة.">Pressure vessels, columns, reactors, process skids, heat exchangers, storage tanks (crude, fuel, LPG, LNG, chemical) and specialized valves.</p>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/bioreactors.webp" alt="Chemical & Pharmaceutical"></div>
+        <h3 data-ar="التصنيع الكيميائي والصيدلاني">Chemical & Pharmaceutical Manufacturing</h3>
+        <p data-ar="مفاعلات مخلوطة وحيوية ومفاعلات بلمرة وخزانات عمليات ووحدات تنظيف وخزانات تخزين بمواصفات صيدلانية.">Stirred tank reactors, bioreactors, polymerization reactors, process tanks, CIP/SIP skids and pharma-grade storage tanks.</p>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/steam-boilers.webp" alt="Power Generation & Energy"></div>
+        <h3 data-ar="توليد الطاقة والطاقة المتجددة">Power Generation & Energy</h3>
+        <p data-ar="غلايات بخارية وحرارة مهدرة وسخانات مياه التغذية وأوعية نزع الهواء وأنظمة تخزين الطاقة الحرارية.">Steam and waste-heat boilers, economizers, feedwater heaters, deaerators, steam drums and thermal energy storage systems.</p>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/water-storage-tanks.webp" alt="Water Treatment & Utilities"></div>
+        <h3 data-ar="معالجة المياه والمرافق">Water Treatment & Utilities</h3>
+        <p data-ar="خزانات مياه ومكافحة حرائق ووحدات معالجة للاستخدام البلدي والصناعي.">Water storage tanks, fire-fighting tanks and water treatment skids for municipal and industrial use.</p>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/blast-furnace-gas-valves.webp" alt="Steel & Metals"></div>
+        <h3 data-ar="الصلب والمعادن">Steel & Metals</h3>
+        <p data-ar="صمامات غاز الأفران العالية ومواقد الهواء الساخن ومعدات تنظيف الغاز.">Blast furnace gas valves, hot blast stove valves and gas-cleaning equipment.</p>
+    </div>
+
+    <!-- 6 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/hvac-thermal-skids.webp" alt="HVAC & Infrastructure"></div>
+        <h3 data-ar="التكييف والبنية التحتية">HVAC & Infrastructure</h3>
+        <p data-ar="خزانات التمدد والخزانات العازلة ووحدات الحرارة وأنظمة أنابيب التكييف الرئيسية.">Expansion tanks, buffer tanks, thermal skids and high-side HVAC pipeline systems.</p>
+    </div>
+
+    <!-- 7 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/condenser.webp" alt="Food & Beverage Processing"></div>
+        <h3 data-ar="الأغذية والمشروبات">Food & Beverage Processing</h3>
+        <p data-ar="أوعية تعقيم ومبادلات حرارية صحية وخزانات تخمير وأنظمة تنظيف CIP.">Sanitary pressure vessels, hygienic heat exchangers, fermentation tanks and CIP (Clean-In-Place) systems.</p>
+    </div>
+
+    <!-- 8 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/tray-column.webp" alt="Hydrogen & Renewables"></div>
+        <h3 data-ar="الهيدروجين والطاقة المتجددة">Hydrogen & Renewables</h3>
+        <p data-ar="أوعية تخزين الهيدروجين عالي الضغط ومفاعلات التحليل الكهربائي.">High-pressure hydrogen storage vessels, electrolyzers, and specialized components for green energy projects.</p>
+    </div>
+
+    <!-- 9 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/surge-tank.webp" alt="Marine & Offshore"></div>
+        <h3 data-ar="القطاع البحري والبحري">Marine & Offshore</h3>
+        <p data-ar="معدات معالجة مياه البحر ومبادلات حرارية بحرية وأوعية ضغط مقاومة للتآكل.">Marine-grade heat exchangers, seawater treatment equipment, and corrosion-resistant pressure vessels for offshore platforms.</p>
+    </div>
+
+    <!-- 10 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/surge-drum.webp" alt="Mining & Minerals"></div>
+        <h3 data-ar="التعدين والمعادن">Mining & Minerals</h3>
+        <p data-ar="أوعية استخلاص ومفاعلات ترشيح وخزانات تعويم ومبادلات حرارية للمعالجة.">Extraction vessels, leaching reactors, flotation tanks, and heavy-duty heat exchangers for mineral processing.</p>
+    </div>
+
+    <!-- 11 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/vacuum-chamber.webp" alt="Cement & Lime"></div>
+        <h3 data-ar="الأسمنت والجير">Cement & Lime</h3>
+        <p data-ar="معدات معالجة غاز العادم وأوعية تبريد وأنظمة استرداد الحرارة المهدرة.">Exhaust gas treatment equipment, cooling vessels, and waste heat recovery systems for cement kilns.</p>
+    </div>
+
+    <!-- 12 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/waste-heat-boilers.webp" alt="Pulp & Paper"></div>
+        <h3 data-ar="الورق واللب">Pulp & Paper</h3>
+        <p data-ar="مفاعلات هضم وتصنيع اللب وخزانات معالجة كيميائية ومبادلات حرارية.">Digesters, pulp processing reactors, chemical treatment tanks, and heat exchangers for paper mills.</p>
+    </div>
+
+    <!-- 13 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/thermal-oil-heaters.webp" alt="Semiconductor & Electronics"></div>
+        <h3 data-ar="أشباه الموصلات والإلكترونيات">Semiconductor & Electronics</h3>
+        <p data-ar="أوعية غازات عالية النقاء وأنظمة معالجة كيميائية دقيقة.">Ultra-high purity gas vessels, precise chemical processing equipment, and cleanroom-compatible systems.</p>
+    </div>
+
+    <!-- 14 -->
+    <div class="card">
+        <div class="feature-image"><img src="assets/images/products/scrubber-vessel.webp" alt="Agriculture & Fertilizers"></div>
+        <h3 data-ar="الزراعة والأسمدة">Agriculture & Fertilizers</h3>
+        <p data-ar="مفاعلات الأمونيا وأوعية تخزين الأسمدة ومعدات معالجة الحمض.">Ammonia reactors, fertilizer storage vessels, and acid handling equipment for agricultural chemical production.</p>
+    </div>
+
+</div>
+</section>
+
+<section class="sec"><div class="w"><div class="rounded-3xl text-center text-white px-6 py-12 md:p-14 bg-gradient-to-r from-bd to-brand"><h2 class="text-3xl md:text-4xl font-extrabold" data-ar="هل أنت مستعد لبدء مشروعك؟">Ready to Start Your Project?</h2><p class="text-orange-50 mt-3" data-ar="احصل على عرض سعر مخصص من فريقنا الهندسي.">Get a custom quote from our engineering team — pressure vessels, heat exchangers, boilers & HVAC systems.</p>
 <div class="flex flex-wrap gap-3 justify-center mt-7"><a class="btn !bg-white !text-bd hover:!bg-orange-50" href="contact.html" data-ar="اتصل بنا الآن">Contact Us Now</a><a class="btn btn-o" href="products.html" data-ar="عرض كل المنتجات">View All Products</a></div></div></div></section>
 </main>
 <script src="assets/js/data.js"></script>
